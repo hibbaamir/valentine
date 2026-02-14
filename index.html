@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="card">
+
+      <!-- =========================
+           QUESTION SCREEN
+      ========================== -->
+      <div id="questionScreen">
+        <div class="emoji">🥺💘</div>
+
+        <h1>Walid, will you be my Valentine?</h1>
+        <p class="sub">Choose wisely… 😭</p>
+
+        <div class="btn-area" id="btnArea">
+          <button id="yesBtn" class="btn yes">Yes 💖</button>
+          <button id="noBtn" class="btn no">No 😶</button>
+        </div>
+      </div>
+
+      <!-- =========================
+           FINAL SCREEN
+      ========================== -->
+      <div id="resultScreen" class="hidden">
+
+        <!-- TOP -->
+        <div class="finalTop">
+          <h2 class="yay">YAYYYYY!!! 💖✨</h2>
+          <p class="finalText">
+            You're officially my Valentine 💌 <br />
+            I love you so much.
+          </p>
+        </div>
+
+        <!-- MIDDLE (GIF) -->
+        <div class="finalMiddle">
+          <!-- 🎇 CHANGE GIF HERE -->
+          <img
+            class="finalGif"
+            src="https://bestanimations.com/media/fireworks2/367172827red-green-firework-explosions.gif"
+            alt="Fireworks"
+          />
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="finalBottom">
+          <button id="againBtn" class="btn again">Replay 🔁</button>
+        </div>
+
+      </div>
+
+      <!-- =========================
+           AUDIO
+      ========================== -->
+
+      <!-- 🎵 CHANGE BACKGROUND MUSIC HERE -->
+      <audio id="bgMusic" loop preload="auto">
+        <source
+          src="nastelbom-love-466198.mp3"
+          type="audio/mpeg"
+        />
+      </audio>
+
+      <!-- 🎆 CHANGE FIREWORKS SOUND HERE -->
+      <audio id="fireworksSound" preload="auto">
+        <source
+          src="freesound_community-fireworks-29629.mp3"
+          type="audio/mpeg"
+        />
+      </audio>
+
+    </div>
+
+    <div id="effectsLayer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
